@@ -1,8 +1,8 @@
 <h1 align="center">Salut salut t'as deux minutes 👋, Je me nomme Elyes</h1>
 
-- 🔭 Je suis entrain de travailler sur **App qui compte les kcal**
+- 🔭 Je suis entrain de travailler sur **Build mon activité !**
 
-- 🌱 Je suis entrain d'apprendre **PHP et machine learning**
+- 🌱 Je suis entrain d'apprendre **machine learning**
 
 - 🤝 Je chercher de l'aide à propos de **Machine Learning**
 
